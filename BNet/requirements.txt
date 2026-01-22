@@ -1,0 +1,24 @@
+click==8.3.1
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.61.1
+iniconfig==2.3.0
+kiwisolver==1.4.9
+matplotlib==3.10.8
+mpmath==1.3.0
+networkx==3.6.1
+numpy==2.4.1
+packaging==25.0
+pandas==2.3.3
+pillow==12.1.0
+pluggy==1.6.0
+pyboolnet @ git+https://github.com/hklarner/pyboolnet@3394310d07e3e25810a828d8da4f6d7241115113
+Pygments==2.19.2
+pygraphviz==1.14
+pyparsing==3.3.1
+pytest==9.0.2
+python-dateutil==2.9.0.post0
+pytz==2025.2
+six==1.17.0
+sympy==1.14.0
+tzdata==2025.3

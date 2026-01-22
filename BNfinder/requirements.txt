@@ -1,0 +1,3 @@
+BNfinder==2.1.1
+fpconst==0.7.2
+numpy==1.16.6

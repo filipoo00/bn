@@ -1,0 +1,10 @@
+#default 0 1
+EXPERIMENTS T0:0 T1:0
+X0	1	1
+X1	1	1
+X2	1	1
+X3	1	0
+X4	0	1
+X5	1	0
+X6	1	1
+X7	0	1

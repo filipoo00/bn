@@ -1,0 +1,13 @@
+network_id,dataset,scoring,SHD,precision,recall,F1
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len50_step1,BDE,8,0.818,0.600,0.692
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len50_step1,MDL,8,0.818,0.600,0.692
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len20_step1,BDE,9,0.800,0.533,0.640
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len20_step1,MDL,9,0.800,0.533,0.640
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len100_step1,BDE,10,0.778,0.467,0.583
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len100_step1,MDL,10,0.778,0.467,0.583
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len20_step3,BDE,10,1.000,0.333,0.500
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len50_step3,MDL,12,0.667,0.400,0.500
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len20_step3,MDL,11,0.833,0.333,0.476
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len50_step3,BDE,13,0.625,0.333,0.435
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len100_step3,MDL,16,0.429,0.200,0.273
+network_ASYMMETRIC-CELL-DIVISION-A,Trajectories30_of_len100_step3,BDE,16,0.400,0.133,0.200
